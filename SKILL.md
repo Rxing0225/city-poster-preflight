@@ -1,6 +1,6 @@
 ---
 name: city-poster-preflight
-description: Preflight, review, and revise city and destination poster series for social publishing. Use for city briefs, landmark checks, copy and typography reviews, cover crops, regional release groups, and preventing rework across editions.
+description: Preflight, review, and revise city and destination poster series for social publishing. Use for city briefs, landmark checks, copy and typography reviews, cover crops, regional release groups, and preventing rework across domestic and international editions with localized poster copy.
 ---
 
 # 城市海报防返工
@@ -11,6 +11,14 @@ description: Preflight, review, and revise city and destination poster series fo
 
 1. 确认当前版本、发布形式、目标、核心创意、锁定项、允许改动、未决项和本轮交付。后来的用户确认覆盖旧偏好；保留上一版，不把审查、试作、批量改稿和发布混为一谈。若未决项会实质改变画幅、主地标、署名或范围，只问必要问题，同时先做不依赖答案的检查。
 2. 批量前先做一张代表样和一张边界样，例如长地名、最窄字区、反光背景。分别通过当前关卡再推广。用户明确要求直接批量时，也先快速试两张，不把一城的处理直接覆盖全组。
+
+## 「一笔一城」带文案版
+
+- 默认选带文案成品 B；无字底图、C05 仅署名版、待审校样不替代 B。先查清源稿是已锁定、试作还是真正可发，交付独立版本，不覆盖旧稿。锁定五城与用户确认的构图、刷痕、地标、文案和标记不因本次规则更新而重做。
+- 3:4 竖版，主版 1080×1440、收藏版 2880×3840，**按最终画布四角绝对 R36 px**。别把 1080 版直接整体放大后作为 R36 成品；只放大也不是原生细节。交付 PNG 和可编辑 SVG，文字、坐标、印章、Logo、底图分层；嵌入照片/插画是位图，不标成全矢量。先定 50–65% 纸面负空间和字区，保持暖棉浆纸、厚涂颜料、干刷飞白；画面大范围颗粒、发虚和塑料反光是拦截项。
+- 海报只印系列眉标、城名与次级名称、单句题眼、地标签注（地标名、已核实的 WGS84 经纬度、批准使用的雅称或印章）、原 Rxing-C05 一次。禁止机位描述、说明腔副句、编号、未授权声明、水印、来历不明的线。中文新稿题眼默认 5–9 个汉字、自然顺口，默认不印标点；明确确认的原文优先，不把汉字数强套到外文。主图无字生成，文字后排，再渲染核对。Logo 用真资产，独立图层、等比缩放、保持字距图形，不硬贴黑白、不重画，位置与环境墨色协调、不抢首读。
+- 海外稿先读 [海外城市文案与排印](references/international-copy.md)。**当地语言为国际版题眼的默认语言，不是把中文逐字翻成英文。** 中文发行分开出版；共用景物与命名来源，不在一张画面硬塞三套文案。资料不足时保留草稿并标明未核验，不能以空白字段、机翻或虚构雅称通过验收。
+- 最终发布前，将每个唯一 PNG 按原像素 100% 逐张看主标题、题眼和底部签注；记录图 ID、SHA256、字形／横线压字／残留／地标签注 PASS/HOLD。相同哈希可复用原像素检查，不同平台分别检查首图、图序及裁切。重导出换哈希则重验，缩略图和脚本通过不能替代目检。
 
 ## 制作和验收关卡
 
