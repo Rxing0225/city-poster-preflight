@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tokyo-tower",
+    "locale": "ja-JP",
+    "direction": "ltr",
+    "city": "東京",
+    "spot": "東京タワー",
+    "headline": "暮れゆく街に塔が灯る",
+    "source": "https://www.gotokyo.org/jp/spot/4/index.html",
+    "edition": "B",
+    "review": "draft",
+    "coordinates": null
+  },
+  {
+    "id": "montreal-kondiaronk",
+    "locale": "fr-CA",
+    "direction": "ltr",
+    "city": "Montréal",
+    "spot": "Belvédère Kondiaronk",
+    "headline": "La ville au pied du mont Royal",
+    "source": "https://montreal.ca/lieux/belvedere-kondiaronk",
+    "edition": "B",
+    "review": "draft",
+    "coordinates": null
+  },
+  {
+    "id": "dubai-creek",
+    "locale": "ar-AE",
+    "direction": "rtl",
+    "city": "دبي",
+    "spot": "خور دبي",
+    "headline": "ترسم العبرة خطًّا على الماء",
+    "source": "https://www.visitdubai.com/ar/places-to-visit/abra-creek-crossing",
+    "edition": "B",
+    "review": "draft",
+    "coordinates": null
+  }
+]
